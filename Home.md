@@ -1,1 +1,1 @@
-> # Welcome to the `tgbot.js` wiki!
+> # Welcome to the `bot.js` wiki!
